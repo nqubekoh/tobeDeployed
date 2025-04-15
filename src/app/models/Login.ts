@@ -1,4 +1,4 @@
 export class Login {
-  emailAddress: string;
-  password: string;
+  emailAddress?: string;
+  password?: string;
 }
