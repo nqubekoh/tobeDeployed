@@ -1,5 +1,4 @@
 import {Component, OnInit} from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import {LoginComponent} from './components/login/login.component';
 
 @Component({
@@ -7,7 +6,7 @@ import {LoginComponent} from './components/login/login.component';
   imports: [LoginComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
-  standalone: true,
+  standalone: true
 })
 export class AppComponent implements OnInit{
   title = 'tobeDeployed';

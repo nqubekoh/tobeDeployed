@@ -2,15 +2,15 @@ import {Component, OnInit} from '@angular/core';
 import {FormControl, FormGroup, ReactiveFormsModule, Validators} from '@angular/forms';
 import {Login} from '../../models/Login';
 import {LoginService} from '../../services/loginService';
-import {HttpClientModule} from '@angular/common/http';
 
 @Component({
   selector: 'app-login',
   templateUrl: './login.component.html',
   imports: [
-    ReactiveFormsModule,HttpClientModule
+    ReactiveFormsModule
   ],
-  styleUrl: './login.component.css'
+  styleUrl: './login.component.css',
+  standalone: true
 })
 export class LoginComponent implements OnInit{
   loginInformationForm: FormGroup = new FormGroup({});
@@ -29,7 +29,7 @@ export class LoginComponent implements OnInit{
     });
   }
 
-  submit(){
+  onSubmit(){
     this.login = this.loginInformationForm.value;
     if (this.loginInformationForm.valid) {
       const credentials :Login = this.login;
