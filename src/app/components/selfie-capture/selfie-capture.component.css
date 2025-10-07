@@ -1,0 +1,67 @@
+.webcam-face-root {
+}
+
+
+.cam-stage {
+  position: relative;
+  width: min(420px, 90vw);
+  aspect-ratio: 3/4; /* portrait */
+  background: #111;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+
+.video-element {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1); /* mirror so user sees selfie preview */
+}
+
+
+.overlay-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+
+.status {
+  color: #ffffff;
+  background: rgba(0,0,0,0.45);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+
+.btn {
+  background: linear-gradient(90deg,#4b6cb7,#182848);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+.preview img {
+  width: 200px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.capture-canvas { display:none; }

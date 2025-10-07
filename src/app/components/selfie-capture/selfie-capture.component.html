@@ -1,0 +1,20 @@
+<div class="webcam-face-root">
+  <div class="cam-stage">
+    <video #video autoplay playsinline muted class="video-element"></video>
+    <canvas #overlay class="overlay-canvas"></canvas>
+    <!-- hidden capture canvas -->
+    <canvas #captureCanvas class="capture-canvas" hidden></canvas>
+  </div>
+
+
+  <div class="controls">
+    <div class="status">{{ statusText }}</div>
+    <button (click)="manualCapture()" class="btn">Take Photo</button>
+  </div>
+
+
+  <div class="preview" *ngIf="capturedImageDataUrl">
+    <h4>Preview</h4>
+    <img [src]="capturedImageDataUrl" alt="captured selfie" />
+  </div>
+</div>
